@@ -1,0 +1,31 @@
+[project]
+name = "es-imprv"
+version = "0.1.0"
+description = "Elasticsearch improvement experiments"
+requires-python = ">=3.11"
+dependencies = []
+
+# [tool.codeflash]
+# formatter-cmds = ["black", "isort"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.black]
+line-length = 88
+
+[tool.codeflash]
+# All paths are relative to this pyproject.toml's directory.
+module-root = "."
+tests-root = "tests"
+test-framework = "pytest"
+ignore-paths = []
+formatter-cmds = ["ruff"]
+
+[dependency-groups]
+dev = [
+    "black>=25.1.0",
+    "codeflash>=0.16.6",
+    "isort>=6.0.1",
+    "ruff>=0.12.11",
+]
